@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fantasy Team</title>
+</head>
+<body>
+    <h1>Fantasy Team for {{ team1 }} vs {{ team2 }} at {{ venue }}</h1>
+    
+    <h2>Main Team (11 Players)</h2>
+    <table border="1">
+        <tr>
+            <th>Player Name</th>
+            <th>Team</th>
+            <th>Type</th>
+            <th>Credits</th>
+            <th>Role</th>
+            <th>Predicted Points</th>
+        </tr>
+        {% for player in main_team %}
+        <tr>
+            <td>{{ player.name }}</td>
+            <td>{{ player.team }}</td>
+            <td>{{ player.type }}</td>
+            <td>{{ player.credits }}</td>
+            <td>{{ player.role if 'role' in player else 'Player' }}</td>
+            <td>{{ player.points }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <h2>Backup Players (4 Players)</h2>
+    <table border="1">
+        <tr>
+            <th>Player Name</th>
+            <th>Team</th>
+            <th>Type</th>
+            <th>Credits</th>
+            <th>Predicted Points</th>
+        </tr>
+        {% for player in backups %}
+        <tr>
+            <td>{{ player.name }}</td>
+            <td>{{ player.team }}</td>
+            <td>{{ player.type }}</td>
+            <td>{{ player.credits }}</td>
+            <td>{{ player.points }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

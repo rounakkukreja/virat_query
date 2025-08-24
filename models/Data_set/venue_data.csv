@@ -1,0 +1,37 @@
+Stadium,Year,batting_friendly,bowling_friendly,number_of_catches_dropped,venue_id,Dew,Spin_friendly,Pace_friendly,Straight_boundary,Square_boundary,Maximum_tempertaure(day),Minimum_tempertature(day),Maximum_tempertaure(night),Minimum_tempertature(night)
+M. A. Chidambaram Stadium,2023,1,0,5,1,Moderate,1,0,70,68,36,34,29,27
+M. A. Chidambaram Stadium,2024,1,0,3,1,Low,1,0,70,68,38,37,29,27
+M. A. Chidambaram Stadium,2025,1,0,4,1,High,1,0,70,68,37,35,31,30
+Arun Jaitley Stadium,2023,1,0,6,2,Low,1,0,70,65,44,37,27,25
+Arun Jaitley Stadium,2024,1,0,4,2,Low,1,0,70,65,40,38,28,26
+Arun Jaitley Stadium,2025,1,0,5,2,Moderate,1,0,70,65,40,38,29,27
+Narendra Modi Stadium,2023,1,0,4,3,Low,1,0,75,75,36,32,30,28
+Narendra Modi Stadium,2024,1,0,3,3,Moderate,1,0,75,75,37,34,30,30
+Narendra Modi Stadium,2025,1,0,5,3,High,1,0,75,75,35,30,30,30
+Eden Gardens,2023,0,1,7,4,High,1,0,70,69,37,33,28,25
+Eden Gardens,2024,0,1,6,4,Moderate,1,0,70,69,39,32,27,27
+Eden Gardens,2025,0,1,5,4,High,1,0,70,69,32,29,28,28
+BRSABV Ekana Stadium,2023,0,1,8,5,Low,1,0,70,68,35,33,16,13
+BRSABV Ekana Stadium,2024,0,1,7,5,Moderate,1,0,70,68,36,34,17,14
+BRSABV Ekana Stadium,2025,0,1,6,5,High,1,0,70,68,30,26,16,13
+Wankhede Stadium,2023,1,0,4,6,High,0,1,70,65,33,28,28,25
+Wankhede Stadium,2024,1,0,3,6,Moderate,0,1,70,65,34,29,29,26
+Wankhede Stadium,2025,1,0,5,6,High,0,1,70,65,35,30,30,27
+Maharaja Yadavindra Singh Stadium,2023,1,0,5,7,Moderate,0,1,70,70,32,28,23,20
+Maharaja Yadavindra Singh Stadium,2024,1,0,4,7,Low,0,1,70,70,34,30,25,22
+Maharaja Yadavindra Singh Stadium,2025,1,0,6,7,High,0,1,70,70,35,31,27,24
+Sawai Mansingh Stadium,2023,0,1,7,8,Low,0,1,70,68,36,28,26,24
+Sawai Mansingh Stadium,2024,0,1,6,8,Moderate,0,1,70,68,37,29,27,25
+Sawai Mansingh Stadium,2025,0,1,5,8,High,0,1,70,68,38,30,28,26
+M. Chinnaswamy Stadium,2023,1,0,4,9,High,0,1,70,65,32,27,25,22
+M. Chinnaswamy Stadium,2024,1,0,3,9,Moderate,0,1,70,65,33,28,26,23
+M. Chinnaswamy Stadium,2025,1,0,5,9,High,0,1,70,65,34,29,27,24
+Rajiv Gandhi Stadium,2023,1,0,6,10,Moderate,1,0,70,68,34,28,25,22
+Rajiv Gandhi Stadium,2024,1,0,5,10,Low,1,0,70,68,35,29,26,23
+Rajiv Gandhi Stadium,2025,1,0,4,10,High,1,0,70,68,36,30,27,24
+Assam  Cricket Association Stadium,2023,1,0,,11,High,0,0,72,67,36,30,28,24
+Assam  Cricket Association Stadium,2024,,,,,,,,72,67,,,,
+Assam  Cricket Association Stadium,2025,,,,,,,,72,67,,,,
+HPCA stadium,2023,1,1,,12,Moderate,0,1,68,63,32,25,20,15
+HPCA stadium,2024,,,,,,,,68,63,,,,
+HPCA stadium,2025,,,,,,,,68,63,,,,

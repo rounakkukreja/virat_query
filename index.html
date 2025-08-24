@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fantasy Team Generator</title>
+</head>
+<body>
+    <h1>Generate Fantasy Team</h1>
+    <form method="POST" action="/predict">
+        <label>Team 1:</label>
+        <select name="team1">
+            {% for team in teams %}
+                <option value="{{ team }}">{{ team }}</option>
+            {% endfor %}
+        </select>
+        
+        <label>Team 2:</label>
+        <select name="team2">
+            {% for team in teams %}
+                <option value="{{ team }}">{{ team }}</option>
+            {% endfor %}
+        </select>
+        
+        <label>Venue:</label>
+        <input type="text" name="venue" required>
+        
+        <button type="submit">Generate Team</button>
+    </form>
+</body>
+</html>
